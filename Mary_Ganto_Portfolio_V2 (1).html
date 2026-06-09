@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mary Feb Angela Ganto | Portfolio V2</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0b0b0b,#2e2e2e,#c0c0c0,#111);
+color:white;
+line-height:1.6;
+}
+header{
+position:fixed;
+top:0;width:100%;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(12px);
+padding:20px 8%;
+z-index:100;
+}
+nav{display:flex;justify-content:space-between}
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 8% 60px;
+gap:50px;
+}
+.hero h1{font-size:4.5rem}
+.hero p{font-size:1.2rem;color:#e0e0e0}
+.photo img{
+width:420px;
+border-radius:30px;
+border:4px solid #c0c0c0;
+box-shadow:0 0 40px rgba(255,255,255,.25);
+}
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 30px;
+background:silver;
+color:black;
+text-decoration:none;
+border-radius:12px;
+font-weight:bold;
+}
+section{padding:80px 8%}
+h2{font-size:2.5rem;margin-bottom:25px}
+.card{
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.15);
+padding:30px;
+border-radius:20px;
+}
+.timeline{
+border-left:3px solid silver;
+padding-left:30px;
+}
+.timeline-item{
+margin-bottom:30px;
+position:relative;
+}
+.timeline-item:before{
+content:'';
+position:absolute;
+left:-39px;
+top:8px;
+width:14px;height:14px;
+background:silver;
+border-radius:50%;
+}
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+.skill{
+background:rgba(255,255,255,.08);
+padding:15px;
+border-radius:12px;
+text-align:center;
+}
+input,textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+button{
+padding:15px 25px;
+border:none;
+background:silver;
+font-weight:bold;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div><strong>MARY FEB ANGELA GANTO</strong></div>
+<div>Professional Portfolio</div>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Mary Feb Angela Ganto</h1>
+<p><strong>Revenue & Retention Specialist</strong></p>
+<p>Helping businesses grow through customer service excellence, retention strategies, and relationship management.</p>
+
+<div class="card" style="margin-top:25px;">
+“Success is not final, failure is not fatal: it is the courage to continue that counts.”
+</div>
+
+<a href="#contact" class="btn">Let's Work Together</a>
+</div>
+
+<div class="photo">
+<img src="660ca155-2a45-430d-ac56-e220b24cd3b0.jpg" alt="Mary Feb Angela Ganto">
+</div>
+</section>
+
+<section>
+<h2>About Me</h2>
+<div class="card">
+I am a motivated and results-driven professional with experience in customer service, business operations, and client relationship management. My goal is to help businesses improve customer satisfaction, retention, and long-term growth.
+</div>
+</section>
+
+<section>
+<h2>Experience Timeline</h2>
+<div class="card timeline">
+
+<div class="timeline-item">
+<h3>Service Crew</h3>
+<p><strong>McDonald's – Gaisano Capital Surigao City</strong></p>
+<p>August 2024 – January 2025</p>
+<p>
+Delivered excellent customer service in a fast-paced environment, handled customer orders, maintained cleanliness and food safety standards, and worked collaboratively with team members to ensure smooth daily operations.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Professional Skills</h2>
+<div class="skills">
+<div class="skill">Customer Service</div>
+<div class="skill">Communication Skills</div>
+<div class="skill">Problem Solving</div>
+<div class="skill">Time Management</div>
+<div class="skill">Team Collaboration</div>
+<div class="skill">Administrative Support</div>
+<div class="skill">Email Management</div>
+<div class="skill">Working Under Pressure</div>
+</div>
+</section>
+
+<section>
+<h2>Services</h2>
+<div class="card">
+<ul>
+<li>Customer Support</li>
+<li>Virtual Assistance</li>
+<li>Administrative Support</li>
+<li>Email Management</li>
+<li>Data Entry</li>
+<li>Revenue & Retention Support</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>My Journey</h2>
+<div class="card">
+Through determination, adaptability, and continuous learning, I have overcome challenges and developed valuable professional skills. Every experience has strengthened my commitment to delivering excellent service and helping businesses succeed.
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="card">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="6" placeholder="Your Message"></textarea>
+<button>Send Message</button>
+</div>
+</section>
+
+</body>
+</html>
